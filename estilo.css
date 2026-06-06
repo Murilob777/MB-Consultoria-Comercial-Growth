@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+/* Configuração geral do corpo do site */
+body {
+    font-family:/* Arial, Helvetica, sans-serif;*/ sans-serif;
+    background-color: /*#ffffff;*/   #F5F0E8;  /*cor antiga #12151C*/
+    color: /*#222;*/  #2C1810;    /*cor antiga #E8E8E8*/
+}
+
+
+/* ================= HEADER ================= */
+header {
+
+    /* Organiza os itens lado a lado */
+    display: flex;
+
+    /* Espaço entre logo e menu */
+    justify-content: space-between;
+
+    /* Centraliza verticalmente */
+    align-items: center;
+
+    /* Espaçamento interno */
+    padding: 20px 50px;
+
+    /* Cor do fundo */
+    background-color:#4A1028; /*cor antiga #000*/
+
+    /* Cor do texto */
+    color: #F5F0E8;      /*cor antiga "white"*/
+
+    /* Menu fixo no topo */
+    position: fixed;
+
+    /* Mantém no topo */
+    top: 0;
+
+    /* Largura total */
+    width: 100%;
+}
+
+
+/* Remove bolinhas da lista */
+nav ul {
+    list-style: none;
+
+    /* Deixa os itens em linha */
+    display: flex;
+
+    gap: 20px;
+}
+
+
+/* Links do menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: #C9A84C; /*cor antiga #999*/
+}
+
+
+/* ================= HERO ================= */
+.hero {
+
+    /* Altura total da tela */
+    height: 100vh;
+
+    /* Centraliza o conteúdo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* IMAGEM DE FUNDO */
+    background-image: url('IMAGENS/img-de-ambas-BANNER.png');
+
+    /* Faz a imagem ocupar toda a tela */
+    background-size: cover;
+
+    /* Centraliza a imagem */
+    background-position: center;
+
+    /* Evita repetição */
+    background-repeat: no-repeat;
+
+    /* Cor do texto 
+    color: #F5F0E8; /*cor antiga "white"*/  
+
+    /* Centraliza textos 
+    text-align: center;*/
+
+    /* Espaçamento */
+    padding: 20px;
+
+    /* Escurece levemente a imagem */
+    position: relative;
+}
+
+/* Camada escura em cima da imagem 
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);  /*cor antiga (0,0,0,0.5)
+}*/
+
+/* Faz o texto ficar acima da camada escura
+.hero-texto {
+
+    position: relative;
+
+    z-index: 1;
+} */
+
+/* Título principal 
+.hero h2 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}*/
+
+
+/* Texto abaixo do título 
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}*/
+
+
+/* Botão principal 
+.hero button {
+    padding: 15px 30px;
+    border: none;
+    background-color:  #F5F0E8; /*cor antiga "white"
+    cursor: pointer;
+    transition: 0.3s;
+}*/
+
+
+/* Hover do botão 
+.hero button:hover {
+    background-color:  #C9A84C; /*cor antiga #ccc
+}*/
+
+
+/* ================= SEÇÕES ================= */
+section {
+    padding: 100px 50px;
+}
+
+
+.sobre{
+   /* background-color: #2E0610; /*antiga #4A1028
+    color: #F5F0E8;*/
+
+     padding: 0; /* remove o espaçamento para o banner ocupar tudo */
+
+}
+
+.sobre img {
+    width: 100%;   /* ocupa toda a largura */
+    display: block; /* remove espaço extra abaixo da imagem */
+    max-height: 100vh;  /* nunca ultrapassa a altura da tela */
+    object-fit: cover;  /* mantém proporção sem distorcer */
+}
+   
+
+/*
+.cards-servicos {
+
+    /* Layout em grade 
+    display: grid;
+
+    /* Cria colunas automáticas 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+
+    margin-top: 40px;
+    color: #C9A84C; /*#2C1810*//*cor do texto dentro dos cards antiga #12151C
+    background-color: #F5F0E8;
+}*/
+
+.servicos{
+    padding: 0%;
+}
+
+.servicos img{
+    width: 100%;
+    display: block;
+    max-height: 120vh;
+    object-fit: cover;
+}
+
+
+
+
+
+
+/* Card individual */
+.card {
+    background-color: #4A1028;   /*#EDE6D6*/  /*cor antiga #f4f4f4*/
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+/* Efeito ao passar o mouse */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ================= PORTFÓLIO ================= 
+.galeria {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+
+    margin-top: 40px;
+}*/
+
+/* Título da seção centralizado */
+.portfolio h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Grade responsiva: 
+   - Em telas grandes: 3 ou 4 colunas
+   - Em telas menores: colunas se ajustam automaticamente */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+    padding: 0 20px;
+}
+
+/* Cada card da galeria */
+.card-imagem {
+
+    /* Esconde qualquer parte da imagem que ultrapasse o card */
+    overflow: hidden;
+
+    /* Bordas arredondadas para visual moderno */
+    border-radius: 10px;
+
+    /* Sombra sutil para dar profundidade */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    /* Define altura fixa — todos os cards terão o mesmo tamanho */
+    height: 200px;
+
+    /* Fundo cinza claro caso a imagem demore carregar */
+    background-color: #f0f0f0;
+
+    /* Animação suave ao passar o mouse */
+    transition: transform 0.3s, box-shadow 0.3s;
+ 
+}
+
+/* Efeito ao passar o mouse no card */
+.card-imagem:hover {
+    transform: translateY(-5px); /* sobe levemente */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* sombra mais forte */
+}
+
+/* A imagem dentro do card */
+.card-imagem img {
+
+    /* Ocupa 100% da largura e altura do card */
+    width: 100%;
+    height: 100%;
+
+    /* ESSENCIAL: mantém proporção e corta o excesso para caber no card */
+    /* Isso é o que deixa todas as imagens do mesmo tamanho */
+    object-fit: cover;
+
+    /* Remove espaço extra que imagens têm por padrão */
+    display: block;
+}
+
+/* Espaço das imagens */
+.imagem {
+    height: 250px;
+    background-color: #EDE6D6;    /* antiga cor #ddd*/
+    border-radius: 10px;
+}
+
+
+
+
+/* ================= CADASTRO ================= */
+    .cadastro {
+    background-color: #6B1F3A; /* navy escuro, alternando com o fundo #1A1F2E*/
+    text-align: center;
+}
+
+/* Subtítulo da seção */
+.cadastro p {
+    margin-bottom: 30px;
+}
+
+/* Caixa do formulário — centralizada com largura controlada */
+.formulario {
+    display: flex;
+    flex-direction: column; /* campos empilhados verticalmente */
+    gap: 16px;              /* espaço entre cada campo */
+    max-width: 480px;       /* largura máxima do formulário */
+    margin: 0 auto;         /* centraliza na tela */
+}
+
+/* Bloco de label + input */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left; /* alinha o texto à esquerda */
+}
+
+/* Texto do label */
+.campo label {
+    color: #C9A84C;    /* dourado padrão do site */
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Campos de input */
+.campo input {
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #C9A84C;  /* borda sutil */ /*cor antiga 2A2F3E*/
+    background-color: #12151C;  /* fundo escuro igual ao body */
+    color: #E8E8E8;             /* texto claro */
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s;
+    font-family: inherit;
+}
+
+/* Borda dourada ao focar no input */
+.campo input:focus {
+    border-color: #C9A84C;
+}
+
+/* Campo de mensagem (textarea) */
+.campo textarea {
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #C9A84C;
+    background-color: #12151C;
+    color: #E8E8E8;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s;
+    font-family: inherit;       /* garante mesma fonte dos inputs */
+    resize: vertical;           /* usuário pode redimensionar só na vertical */
+    min-height: 120px;
+}
+
+/* Borda dourada ao focar no textarea */
+.campo textarea:focus {
+    border-color: #C9A84C;
+}
+
+/* Placeholder discreto */
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #555;
+}
+
+/* Botão de envio */
+.botao-cadastro {
+    margin-top: 8px;
+    padding: 14px;
+    background-color: #C9A84C; /* dourado para destaque */
+    color: #12151C;             /* texto escuro para contraste */
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover do botão */
+.botao-cadastro:hover {
+    background-color: #b8943f; /* dourado mais escuro */
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+/* ================= CONTATO ================= */
+.botao-whatsapp {
+
+    /* Faz o botão se comportar corretamente */
+    display: inline-block;
+
+    /* Espaçamento interno */
+    padding: 15px 30px;
+
+    /* Cor verde padrão do WhatsApp */
+    background-color: #25D366;
+
+    /* Cor do texto */
+    color: white;
+
+    /* Remove sublinhado */
+    text-decoration: none;
+
+    /* Bordas arredondadas */
+    border-radius: 8px;
+
+    /* Espaço acima */
+    margin-top: 20px;
+
+    /* Animação suave */
+    transition: 0.3s;
+
+    
+    
+}
+
+
+.contato{
+    text-align: center;
+}           /*CASO NAO FIQUE BOM É SÓ APAGAR ESTA SEÇÃO */
+
+/* Efeito ao passar o mouse */
+.botao-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #4A1028;
+    color: #F5F0E8;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Faz as imagens aparecerem corretamente */
+.imagem img {
+
+    /* Largura total da div */
+    width: 100%;
+
+    /* Altura fixa */
+    height: 250px;
+
+    /* Mantém proporção bonita */
+    object-fit: cover;
+
+    /* Bordas arredondadas */
+    border-radius: 10px;
+}
